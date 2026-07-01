@@ -1,0 +1,26 @@
+{
+  "id": "630f6ab2-ace2-5b85-9141-33e600310a67",
+  "name": "bsbench-03-rental-management-codex",
+  "publisher": "bs_bench",
+  "version": "1.0.0.4",
+  "brief": "",
+  "description": "",
+  "platform": "1.0.0.0",
+  "application": "27.0.0.0",
+  "idRanges": [
+    {
+      "from": 50100,
+      "to": 99999
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "16.0",
+  "features": [
+    "NoImplicitWith"
+  ],
+  "dependencies": []
+}
